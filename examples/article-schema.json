@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Complete Guide to Schema Markup for SEO in 2024",
+  "image": "https://example.com/article-featured-image.jpg",
+  "datePublished": "2024-01-20T08:00:00+00:00",
+  "dateModified": "2024-01-22T10:30:00+00:00",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Chen",
+    "url": "https://example.com/authors/michael-chen"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SEO Insights",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://example.com/logo.png"
+    }
+  },
+  "description": "Learn how to implement schema markup for better SEO performance and rich results in Google Search.",
+  "articleBody": "Schema markup is structured data that helps search engines understand your content better...",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://example.com/guide-to-schema-markup"
+  }
+}

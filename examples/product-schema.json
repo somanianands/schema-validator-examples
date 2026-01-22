@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Wireless Bluetooth Headphones",
+  "description": "Premium noise-cancelling wireless headphones with 30-hour battery life and superior sound quality",
+  "image": [
+    "https://example.com/photos/headphones-front.jpg",
+    "https://example.com/photos/headphones-side.jpg"
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "AudioTech Pro"
+  },
+  "sku": "ATP-WH-2024",
+  "mpn": "925872",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/products/wireless-headphones",
+    "priceCurrency": "USD",
+    "price": "199.99",
+    "priceValidUntil": "2024-12-31",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "AudioTech Store"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "327"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sarah Johnson"
+      },
+      "datePublished": "2024-01-15",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "Best headphones I've ever owned! Sound quality is incredible and battery lasts forever."
+    }
+  ]
+}

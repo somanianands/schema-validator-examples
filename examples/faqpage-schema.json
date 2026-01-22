@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is schema markup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schema markup is structured data vocabulary that helps search engines understand your content. It uses Schema.org standards to provide context about your pages, enabling rich results in search engines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I validate my schema markup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use SchemaValidator.org to test your structured data. Simply paste your JSON-LD code or enter your page URL, and the validator will check for errors and provide detailed feedback on Schema.org compliance and Rich Results eligibility."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the benefits of using schema markup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schema markup improves SEO by enabling rich results like star ratings, prices, and enhanced snippets in search results. This increases click-through rates and helps search engines better understand and display your content."
+      }
+    }
+  ]
+}
